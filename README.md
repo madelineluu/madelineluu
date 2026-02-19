@@ -20,7 +20,7 @@ I am a Computer Science and Data Science student at the University of Oregon. My
 
 ### Impact Highlights
 
-* **Research**: As a Computing Research Assistant at the [Dreyer Lab](https://www.google.com/search?q=https://github.com/DreyerLab), I engineered Python-based image analysis pipelines. These workflows reduced manual processing time by 98%.
+* **Research**: As a Computing Research Assistant at the [Dreyer Lab](https://github.com/DreyerLabUO), I engineered Python-based image analysis pipelines. These workflows reduced manual processing time by 98%.
 
 
 * **AI Development**: Won 1st Place in the QuackHacks Data Science Track for EchoAI. I integrated the Google Gemini 2.5 Flash API and optimized token usage to reduce API costs by 40%.
